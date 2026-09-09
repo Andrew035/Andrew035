@@ -3,11 +3,12 @@
 I'm [Andrew](https://github.com/Andrew035), a Computer Science graduate from the University of Maryland-Baltimore County.
 I design and build whatever I feel is easy on the eyes.
 If I get an idea, I'm most likely building it.
-My main tech stack is react, typescript/javascript, tailwind, shadcn, a dabble of python aswell.
+My main tech stack is react, typescript/javascript, tailwind, postgresql, docker, and python/java.
 I have a lot of projects but by far my favorite one is [CMSC-447-SWE-Lost-Packages-Project](https://github.com/parkerkopp/CMSC-447-SWE-Lost-Packages-Project).
+Currently working on a private project application for Am Star Transmissions!
 Fun Facts:
-- I have a dog
-- I love me a cup of joe
+- I have a pet shih tzu/chihuahua mix
+- Mushroom coffee is amazing
 - Naruto is my favorite anime
 - Hobbies: gym, running, anime, building things
 
