@@ -6,7 +6,7 @@ If I get an idea, I'm most likely building it.
 My main tech stack is react, typescript/javascript, tailwind, postgresql, docker, and python/java.
 I have a lot of projects but by far my favorite one is [CMSC-447-SWE-Lost-Packages-Project](https://github.com/parkerkopp/CMSC-447-SWE-Lost-Packages-Project).
 
-Currently working on a private project application for Am Star Transmissions!
+Currently working for Am Star Transmissions via Contract!
 
 Fun Facts:
 - I have a pet shih tzu/chihuahua mix
