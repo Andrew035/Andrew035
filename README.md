@@ -4,7 +4,7 @@ I'm [Andrew](https://github.com/Andrew035), a Computer Science graduate from the
 I design and build whatever I feel is easy on the eyes.
 If I get an idea, I'm most likely building it.
 My main tech stack is react, typescript/javascript, tailwind, postgresql, docker, and python/java.
-I have a lot of projects but by far my favorite one is [CMSC-447-SWE-Lost-Packages-Project](https://github.com/parkerkopp/CMSC-447-SWE-Lost-Packages-Project).
+I have a lot of projects but by far my favorite one is [Amstar Transmissions Shop Tracker](https://github.com/Andrew035/amstar).
 
 Currently working for Am Star Transmissions via Contract!
 
